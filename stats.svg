@@ -520,7 +520,7 @@
         <rect x="20" y="67" width="10" height="5" rx="2.5" fill="#A97BFF" class="bar-anim"/>
         
         <text x="20" y="86" class="lang-text">Python</text>
-        <text x="368" y="86" class="lang-pct" text-anchor="end">2.3%</text>
+        <text x="368" y="86" class="lang-pct" text-anchor="end">2.4%</text>
         <rect x="20" y="90" width="348" height="5" rx="2.5" fill="#21262d" fill-opacity="0.8"/>
         <rect x="20" y="90" width="8" height="5" rx="2.5" fill="#3572A5" class="bar-anim"/>
         
